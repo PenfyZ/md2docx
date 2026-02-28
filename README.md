@@ -152,10 +152,8 @@ node md2docx.js --help
 ```
 md2docx/
 ├── md2docx.js          # 主程序
-├── md2docx_setup.bat   # Windows 一键运行脚本
 ├── README.md           # 说明文档
-└── example/
-    └── sample.md       # 示例 Markdown 文件
+
 ```
 
 ---
